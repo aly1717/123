@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>America 250 Merch Campaign Banner</title>
+    <style>
+      :root {
+        --navy: #0a2342;
+        --red: #b22234;
+        --gold: #f2c14e;
+        --white: #ffffff;
+        --slate: #e8eef5;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: #f7f9fc;
+        color: #122033;
+      }
+
+      .campaign-banner {
+        max-width: 1100px;
+        margin: 2rem auto;
+        border-radius: 16px;
+        overflow: hidden;
+        background: linear-gradient(135deg, var(--navy), #153b6d);
+        color: var(--white);
+        box-shadow: 0 12px 30px rgba(9, 30, 66, 0.22);
+      }
+
+      .campaign-banner__inner {
+        padding: clamp(1.25rem, 4vw, 2.5rem);
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        gap: 1.25rem;
+        align-items: center;
+      }
+
+      .campaign-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.35rem 0.7rem;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.13);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        margin-bottom: 0.8rem;
+      }
+
+      .campaign-title {
+        margin: 0;
+        font-size: clamp(1.4rem, 3.7vw, 2.5rem);
+        line-height: 1.15;
+      }
+
+      .campaign-copy {
+        margin: 0.75rem 0 0;
+        color: #e6efff;
+        font-size: clamp(0.95rem, 1.7vw, 1.05rem);
+        max-width: 56ch;
+      }
+
+      .campaign-ctas {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1.2rem;
+      }
+
+      .button {
+        appearance: none;
+        border: none;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.75rem 1.05rem;
+        border-radius: 10px;
+        font-weight: 700;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      }
+
+      .button:hover,
+      .button:focus-visible {
+        transform: translateY(-1px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.22);
+      }
+
+      .button--primary {
+        background: var(--gold);
+        color: #122033;
+      }
+
+      .button--secondary {
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.32);
+        color: var(--white);
+      }
+
+      .campaign-note {
+        margin: 0.8rem 0 0;
+        font-size: 0.9rem;
+        color: #d5e3ff;
+      }
+
+      .campaign-panel {
+        background: var(--white);
+        color: #10253f;
+        border-radius: 12px;
+        padding: 1rem;
+      }
+
+      .campaign-panel h3 {
+        margin-top: 0;
+        margin-bottom: 0.45rem;
+      }
+
+      .campaign-list {
+        margin: 0;
+        padding-left: 1.1rem;
+      }
+
+      .campaign-list li {
+        margin-bottom: 0.35rem;
+      }
+
+      @media (max-width: 860px) {
+        .campaign-banner__inner {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="campaign-banner" aria-label="America 250 merch campaign">
+      <div class="campaign-banner__inner">
+        <div>
+          <span class="campaign-badge">🇺🇸 America 250 • Limited Run</span>
+          <h1 class="campaign-title">Celebrate 250 Years of America with Exclusive Merch</h1>
+          <p class="campaign-copy">
+            Shop commemorative apparel, flags, and patriotic gifts in-store at our Belle Vernon retail location
+            or online from anywhere in the U.S.
+          </p>
+
+          <div class="campaign-ctas">
+            <a class="button button--primary" href="/shop?utm_source=paid_ads&utm_medium=cpc&utm_campaign=america250" aria-label="Shop America 250 merch online">
+              Shop Online
+            </a>
+            <a class="button button--secondary" href="/locations/belle-vernon" aria-label="Visit Belle Vernon retail store details">
+              Visit Belle Vernon Store
+            </a>
+          </div>
+
+          <p class="campaign-note">🚚 Online orders ship nationwide. In-store pickup available while supplies last.</p>
+        </div>
+
+        <aside class="campaign-panel" aria-label="Campaign highlights">
+          <h3>Campaign Highlights</h3>
+          <ul class="campaign-list">
+            <li>Optimized primary CTA for paid ad traffic</li>
+            <li>Dedicated in-store CTA for Belle Vernon visitors</li>
+            <li>Built-in UTM tracking on online shopping button</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </body>
+</html>
